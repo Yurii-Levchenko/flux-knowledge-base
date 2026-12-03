@@ -62,6 +62,7 @@ collectr = [r for r in rows if "1603892248" in json.dumps(r["input"]) or "collec
 | `themes.json`, `analyze.py`, `fetch_reviews.py` | Теми скарг (regex) і скрипти збору й аналізу | — | 10.11.2026 |
 | `google_trends_22-11-2026.json` | Google Trends, США, 5 років: «pokemon card value», «collectr», «tcgplayer», «card grading», «psa grading» — середні за роками і порівняння рік до року | Google Trends | 22.11.2026 |
 | `web_competitor_sales_2026-11-23.json` | Продажі конкурентів через сайт: ціни на сайті й у застосунку, чим приймають оплату, вебвізити, звітність SEC (WorthPoint, Ludex), правила Apple щодо оплати на сайті, бенчмарки частки вебу, розрахунок веб-частини ринку | Сторінки тарифів і код сайтів, SEC, Similarweb, Crunchbase, RevenueCat, суди | 22–23.11.2026 |
+| `pokemonpricetracker_charizard_graded_2026-12-03.json` | Відповідь PokemonPriceTracker API для Base Set Charizard з `includeEbay=true`: продажі за грейдами (PSA, BGS, CGC, SGC, TAG, ACE), ціна raw, заголовки лімітів (100 кредитів/добу, 60/хв, 2 кредити на картку). **Ключа у файлі немає** | PokemonPriceTracker API, безкоштовний тариф | 03.12.2026 |
 | `sources/collectr_state_of_hobby_2026_mid_year.pdf` | Звіт Collectr «State of the TCG Hobby, mid-2026» (самозвіт компанії). © Collectr; оригінал: https://public.getcollectr.com/public-assets/reports/state-of-the-hobby-2026-mid-year-report.pdf | Collectr | 06.2026 |
 
 **Застереження:** тексти відгуків — це користувацький контент з App Store. У документах їх переказуємо, а не цитуємо масово.
