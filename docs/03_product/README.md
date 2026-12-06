@@ -15,3 +15,4 @@
 | [`branding_mintbinder.md`](branding_mintbinder.md) | Брендинг Mintbinder |
 | [`ice_features.md`](ice_features.md) | Пріоритизація фіч за ICE (Аліса, 03.12.2026) |
 | [`feature_plan_defense.md`](feature_plan_defense.md) | Що з ICE уже є в застосунку, прогалини для не-Pokémon, Trader і план до захисту (Юра, 05.12.2026) |
+| [`mintbinder_funnel.md`](mintbinder_funnel.md) | Наша воронка (CJM): креатив → App Store → онбординг → пейвол → підписка; конверсії, CAC, 3 концепти креативів (Юра, 06.12.2026) |
