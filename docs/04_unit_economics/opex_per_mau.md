@@ -9,6 +9,8 @@
 - **платник** — користувач з активною підпискою PRO;
 - **MTok** — мільйон токенів (одиниця оплати Claude API).
 
+> **Оновлення 07.12.2026:** у бекенді скан на Haiku 5.5 без вимкненого thinking і без зменшення фото — ≈ $0,001 за скан, а не $0,0003. Тарифи тепер Basic / Trader без безкоштовного плану (3 скани). Розрахунок на поточні ціни — [`scan_cost_and_margin.md`](scan_cost_and_margin.md).
+
 ## Коротко
 
 1. **Хостинг і база — копійки.** Render + Supabase + дані про ціни + моніторинг коштують ≈ $0,004–0,005 на MAU на місяць при 1M MAU.
@@ -220,3 +222,7 @@ Haiku 5.5, 12 сканів на MAU. Суми в доларах на місяц�
 - Оцінка навантаження — `flux-app/system-design/system-design.md`, розділ 9
 - Дані про ціни карток — [`../02_collectibles/COLLECTIBLES_ANALYSIS.md`](../02_collectibles/COLLECTIBLES_ANALYSIS.md), розділ 7
 - Частки каналів і правила сторів — [`../02_collectibles/COMPETITORS_DEEP_DIVE.md`](../02_collectibles/COMPETITORS_DEEP_DIVE.md), розділ 2
+
+## Журнал змін
+
+- 07.12.2026, Юрій: позначка про поточну вартість скану і посилання на `scan_cost_and_margin.md`.
